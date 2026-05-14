@@ -50,7 +50,7 @@ while True:
         hand1 = all_hands[0]
         hand2 = all_hands[1]
 
-        overlay = np.zeros_like(img)  # IMPORTANT: separate layer
+        overlay = np.zeros_like(img)
 
         t = time.time() * 0.6
 
@@ -89,4 +89,4 @@ while True:
         break
 
 cap.release()
-cv2.destroyAllWindows()
+cv2.destroyAllWindows()  
